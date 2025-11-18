@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0l1rZfDd1K0XjlfJr3yYfsvX0ZlK6f3V7f1nKpV8QWb3xwAoOg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div id="Header-bg">
+        <div class="header-left">
+          <div id="Web-icon">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1l4vckBafrnYNZUmzJOhnW_y-xOhjg_nxrw&s"
+            />
+          </div>
+        </div>
+
+        <div class="header-center">
+          <input id="food-input" type="text" placeholder="Search recipes..." />
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </div>
+
+        <div class="header-right">
+          <button id="btn-mode">Mode</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Discover Delicious Recipes 🍳</h1>
+        <p>Find, cook and enjoy your favorite dishes in just a few clicks.</p>
+        <button class="hero-btn">Explore Recipes</button>
+      </div>
+    </section>
+
+    <!-- ===== RECIPE CARDS SECTION ===== -->
+    <section class="recipe-section">
+      <h2 class="section-title">Popular Recipes</h2>
+
+      <div class="recipe-container">
+        <div class="recipe-card">
+          <img
+            src="https://vismaifood.com/storage/app/uploads/public/914/f47/fa9/thumb__1200_0_0_0_auto.jpg"
+            alt="biryani"
+          />
+          <div class="recipe-info">
+            <h3>Chicken Biryani</h3>
+            <p>
+              A flavorful, aromatic chicken biryani cooked with tender meat and
+              fragrant spice.
+            </p>
+            <button id="biryani" class="view-btn">View Recipe</button>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTGzw9hE0ZDSacxaEw_ZwinJqs82qRjaHSFA&s"
+            alt="cookies"
+          />
+          <div class="recipe-info">
+            <h3>Chocolate Chip Cookies</h3>
+            <p>
+              A classic chocolate chip cookie that's crispy on the edges and
+              soft in the center.
+            </p>
+            <button id="cookies" class="view-btn">View Recipe</button>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <img
+            src="https://cookingorgeous.com/wp-content/uploads/2021/04/shish-tawook-turkish-chicken-kebab-22.jpg"
+            alt="kebabs"
+          />
+          <div class="recipe-info">
+            <h3>Turkish Kebabs</h3>
+            <p>
+              A rich, savory Turkish kebab charred lightly for an irresistible
+              taste.
+            </p>
+            <button id="kebabs" class="view-btn">View Recipe</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED RECIPE MODALS ===== -->
+    <div id="modal-featured-biryani" class="modal">
+      <div class="modal-content">
+        <button
+          type="button"
+          class="close-btn"
+          aria-label="Close featured recipe"
+        >
+          &times;
+        </button>
+        <h3 class="featured-title">Chicken Biryani</h3>
+        <p class="featured-meta featured-calories"></p>
+        <p class="featured-meta featured-prep"></p>
+        <p class="featured-meta featured-servings"></p>
+
+        <div class="featured-section">
+          <h3>Ingredients</h3>
+          <ul class="featured-ingredients featured-list"></ul>
+        </div>
+
+        <div class="featured-section">
+          <h3>Instructions</h3>
+          <ol class="featured-instructions featured-list"></ol>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-featured-cookies" class="modal">
+      <div class="modal-content">
+        <button
+          type="button"
+          class="close-btn"
+          aria-label="Close featured recipe"
+        >
+          &times;
+        </button>
+        <h3 class="featured-title">Chocolate Chip Cookies</h3>
+        <p class="featured-meta featured-calories"></p>
+        <p class="featured-meta featured-prep"></p>
+        <p class="featured-meta featured-servings"></p>
+
+        <div class="featured-section">
+          <h3>Ingredients</h3>
+          <ul class="featured-ingredients featured-list"></ul>
+        </div>
+
+        <div class="featured-section">
+          <h3>Instructions</h3>
+          <ol class="featured-instructions featured-list"></ol>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-featured-kebabs" class="modal">
+      <div class="modal-content">
+        <button
+          type="button"
+          class="close-btn"
+          aria-label="Close featured recipe"
+        >
+          &times;
+        </button>
+        <h3 class="featured-title">Turkish Kebabs</h3>
+        <p class="featured-meta featured-calories"></p>
+        <p class="featured-meta featured-prep"></p>
+        <p class="featured-meta featured-servings"></p>
+
+        <div class="featured-section">
+          <h3>Ingredients</h3>
+          <ul class="featured-ingredients featured-list"></ul>
+        </div>
+
+        <div class="featured-section">
+          <h3>Instructions</h3>
+          <ol class="featured-instructions featured-list"></ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>© 2025 Recipe App | Made with ❤️ by Vineet</p>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html>

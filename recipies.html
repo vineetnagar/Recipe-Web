@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="recipe-container">
+      <div class="recipe-col1">
+        <div id="recipe-box" class="recipe1" data-modal="modal-1">
+          <div id="pizza-text">
+            <h2><i>Classic Margherita Pizza</i></h2>
+          </div>
+          <div id="margherita-pizza">
+            <img
+              src="https://cookingitalians.com/wp-content/uploads/2024/11/Margherita-Pizza.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-1" class="modal modal-recipe1">
+          <div class="modal-content modal-content-recipe1">
+            <span class="close-btn close-btn-recipe1">&times;</span>
+            <h2>Classic Margherita Pizza</h2>
+            <p class="calories1"></p>
+            <p class="cookTime1"></p>
+            <p class="cuisine1"></p>
+            <p class="ingredients1"></p>
+            <p class="instructions1"></p>
+            <p class="prepTime1"></p>
+            <p class="serving1"></p>
+          </div>
+        </div>
+
+        <div id="recipe-box" class="recipe2" data-modal="modal-2">
+          <div id="stirFry-text">
+            <h2><i>Vegetarian Stir-Fry</i></h2>
+          </div>
+          <div id="stir-fry">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIiEN5jwAi4q2roLI-mXJckzZWaY9VfkxhCw&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-2" class="modal modal-recipe2">
+          <div class="modal-content modal-content-recipe2">
+            <span class="close-btn close-btn-recipe2">&times;</span>
+            <h2>Vegetarian Stir-Fry</h2>
+            <p class="calories2"></p>
+            <p class="cookTime2"></p>
+            <p class="cuisine2"></p>
+            <p class="ingredients2"></p>
+            <p class="instructions2"></p>
+            <p class="prepTime2"></p>
+            <p class="serving2"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe3" data-modal="modal-3">
+          <div id="cookies-text">
+            <h2><i>Chocolate Chip Cookies</i></h2>
+          </div>
+          <div id="cookies">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTGzw9hE0ZDSacxaEw_ZwinJqs82qRjaHSFA&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-3" class="modal modal-recipe3">
+          <div class="modal-content modal-content-recipe3">
+            <span class="close-btn close-btn-recipe3">&times;</span>
+            <h2>Chocolate Chip Cookies</h2>
+            <p class="calories3"></p>
+            <p class="cookTime3"></p>
+            <p class="cuisine3"></p>
+            <p class="ingredients3"></p>
+            <p class="instructions3"></p>
+            <p class="prepTime3"></p>
+            <p class="serving3"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe4" data-modal="modal-4">
+          <div id="pasta-text">
+            <h2><i>Chicken Alfredo Pasta</i></h2>
+          </div>
+          <div id="pasta">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcS4ECOplSfGbQ_ZQ4qAu08hy1IPMjn-CQMQ&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-4" class="modal modal-recipe4">
+          <div class="modal-content modal-content-recipe4">
+            <span class="close-btn close-btn-recipe4">&times;</span>
+            <h2>Chicken Alfredo Pasta</h2>
+            <p class="calories4"></p>
+            <p class="cookTime4"></p>
+            <p class="cuisine4"></p>
+            <p class="ingredients4"></p>
+            <p class="instructions4"></p>
+            <p class="prepTime4"></p>
+            <p class="serving4"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe5" data-modal="modal-5">
+          <div id="salsaChicken-text">
+            <h2><i>Mango Salsa Chicken</i></h2>
+          </div>
+          <div id="mangoSalsa-chicken">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtjlMlHzAU9nkHGZhvh1I7vgLKGZbTkPNT1w&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-5" class="modal modal-recipe5">
+          <div class="modal-content modal-content-recipe5">
+            <span class="close-btn close-btn-recipe5">&times;</span>
+            <h2>Mango Salsa Chicken</h2>
+            <p class="calories5"></p>
+            <p class="cookTime5"></p>
+            <p class="cuisine5"></p>
+            <p class="ingredients5"></p>
+            <p class="instructions5"></p>
+            <p class="prepTime5"></p>
+            <p class="serving5"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe6" data-modal="modal-6">
+          <div id="avacado-text">
+            <h2><i>Ouinoa Salad with Avacado</i></h2>
+          </div>
+          <div id="avacado">
+            <img
+              src="https://loveonetoday.com/wp-content/uploads/2018/01/Love-One-Today-Avocado-Recipes-Featured-avocado-kale-and-quinoa-salad.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-6" class="modal modal-recipe6">
+          <div class="modal-content modal-content-recipe6">
+            <span class="close-btn close-btn-recipe6">&times;</span>
+            <h2>Ouinoa Salad with Avacado</h2>
+            <p class="calories6"></p>
+            <p class="cookTime6"></p>
+            <p class="cuisine6"></p>
+            <p class="ingredients6"></p>
+            <p class="instructions6"></p>
+            <p class="prepTime6"></p>
+            <p class="serving6"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe7" data-modal="modal-7">
+          <div id="tomatoDish-text">
+            <h2><i>Tomato Basil Bruschetta</i></h2>
+          </div>
+          <div id="tomato-dish">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSOZZo4IKvFyC4KPtqlRlQkq1LBTNGbHBDZQ&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-7" class="modal modal-recipe7">
+          <div class="modal-content modal-content-recipe7">
+            <span class="close-btn close-btn-recipe7">&times;</span>
+            <h2>Tomato Basil Bruschetta</h2>
+            <p class="calories7"></p>
+            <p class="cookTime7"></p>
+            <p class="cuisine7"></p>
+            <p class="ingredients7"></p>
+            <p class="instructions7"></p>
+            <p class="prepTime7"></p>
+            <p class="serving7"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe8" data-modal="modal-8">
+          <div id="beefDish-text">
+            <h2><i>Beef and Broccoli Stir-Fry</i></h2>
+          </div>
+          <div id="beef-dish">
+            <img
+              src="https://recipe30.com/wp-content/uploads/2024/03/Beef-And-Broccoli-Stir-Fry.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-8" class="modal modal-recipe8">
+          <div class="modal-content modal-content-recipe8">
+            <span class="close-btn close-btn-recipe8">&times;</span>
+            <h2>Beef and Broccoli Stir-Fry</h2>
+            <p class="calories8"></p>
+            <p class="cookTime8"></p>
+            <p class="cuisine8"></p>
+            <p class="ingredients8"></p>
+            <p class="instructions8"></p>
+            <p class="prepTime8"></p>
+            <p class="serving8"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe9" data-modal="modal-9">
+          <div id="capreseSalad-text">
+            <h2><i>Caprese Salad</i></h2>
+          </div>
+          <div id="caprese-salad">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFHgOj6xQszZq0A54_9xunjhTR4xbLncgkCw&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-9" class="modal modal-recipe9">
+          <div class="modal-content modal-content-recipe9">
+            <span class="close-btn close-btn-recipe9">&times;</span>
+            <h2>Caprese Salad</h2>
+            <p class="calories9"></p>
+            <p class="cookTime9"></p>
+            <p class="cuisine9"></p>
+            <p class="ingredients9"></p>
+            <p class="instructions9"></p>
+            <p class="prepTime9"></p>
+            <p class="serving9"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe10" data-modal="modal-10">
+          <div id="shrimpScampi-text">
+            <h2><i>Shrimp Scampi Pasta</i></h2>
+          </div>
+          <div id="shrimp-scampi">
+            <img
+              src="https://cdn11.bigcommerce.com/s-5ljyj9oebs/images/stencil/600x600/products/3118/42637/P091722222900_1__06189.1754594683.jpg?c=2"
+            />
+          </div>
+        </div>
+
+        <div id="modal-10" class="modal modal-recipe10">
+          <div class="modal-content modal-content-recipe10">
+            <span class="close-btn close-btn-recipe10">&times;</span>
+            <h2>Shrimp Scampi Pasta</h2>
+            <p class="calories10"></p>
+            <p class="cookTime10"></p>
+            <p class="cuisine10"></p>
+            <p class="ingredients10"></p>
+            <p class="instructions10"></p>
+            <p class="prepTime10"></p>
+            <p class="serving10"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe11" data-modal="modal-11">
+          <div id="chickenBiryani-text">
+            <h2><i>Chicken Biryani</i></h2>
+          </div>
+          <div id="chicken-biryani">
+            <img
+              src="https://vismaifood.com/storage/app/uploads/public/914/f47/fa9/thumb__1200_0_0_0_auto.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-11" class="modal modal-recipe11">
+          <div class="modal-content modal-content-recipe11">
+            <span class="close-btn close-btn-recipe11">&times;</span>
+            <h2>Chicken Biryani</h2>
+            <p class="calories11"></p>
+            <p class="cookTime11"></p>
+            <p class="cuisine11"></p>
+            <p class="ingredients11"></p>
+            <p class="instructions11"></p>
+            <p class="prepTime11"></p>
+            <p class="serving11"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe12" data-modal="modal-12">
+          <div id="chickenKarahi-text">
+            <h2><i>Chicken Karahi</i></h2>
+          </div>
+          <div id="chicken-karahi">
+            <img
+              src="https://feastingfood.com/wp-content/uploads/2024/10/Chicken-Karahi-1.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-12" class="modal modal-recipe12">
+          <div class="modal-content modal-content-recipe12">
+            <span class="close-btn close-btn-recipe12">&times;</span>
+            <h2>Chicken Karahi</h2>
+            <p class="calories12"></p>
+            <p class="cookTime12"></p>
+            <p class="cuisine12"></p>
+            <p class="ingredients12"></p>
+            <p class="instructions12"></p>
+            <p class="prepTime12"></p>
+            <p class="serving12"></p>
+            <button class="action-btn">Okay</button>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe13" data-modal="modal-13">
+          <div id="alooKeema-text">
+            <h2><i>Aloo Keema</i></h2>
+          </div>
+          <div id="aloo-keema">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwN8_fmcrKvmpAIXiupWcdinRCuci19IFL1g&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-13" class="modal modal-recipe13">
+          <div class="modal-content modal-content-recipe13">
+            <span class="close-btn close-btn-recipe13">&times;</span>
+            <h2>Aloo Keema</h2>
+            <p class="calories13"></p>
+            <p class="cookTime13"></p>
+            <p class="cuisine13"></p>
+            <p class="ingredients13"></p>
+            <p class="instructions13"></p>
+            <p class="prepTime13"></p>
+            <p class="serving13"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe14" data-modal="modal-14">
+          <div id="kebabs-text">
+            <h2><i>Chapli Kebabs</i></h2>
+          </div>
+          <div id="kebabs">
+            <img src="https://i.ytimg.com/vi/r7uHBnio2vE/maxresdefault.jpg" />
+          </div>
+        </div>
+
+        <div id="modal-14" class="modal modal-recipe14">
+          <div class="modal-content modal-content-recipe14">
+            <span class="close-btn close-btn-recipe14">&times;</span>
+            <h2>Chapli Kebabs</h2>
+            <p class="calories14"></p>
+            <p class="cookTime14"></p>
+            <p class="cuisine14"></p>
+            <p class="ingredients14"></p>
+            <p class="instructions14"></p>
+            <p class="prepTime14"></p>
+            <p class="serving14"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe15" data-modal="modal-15">
+          <div id="makkaRoti-text">
+            <h2><i>Saag (Spinach) with Makki di Roti</i></h2>
+          </div>
+          <div id="makka-roti">
+            <img
+              src="https://rajjoskitchen.com/wp-content/uploads/2024/02/IMG-20240201-WA0006.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-15" class="modal modal-recipe15">
+          <div class="modal-content modal-content-recipe15">
+            <span class="close-btn close-btn-recipe15">&times;</span>
+            <h2>Saag (Spinach) with Makki di Roti</h2>
+            <p class="calories15"></p>
+            <p class="cookTime15"></p>
+            <p class="cuisine15"></p>
+            <p class="ingredients15"></p>
+            <p class="instructions15"></p>
+            <p class="prepTime15"></p>
+            <p class="serving15"></p>
+          </div>
+        </div>
+      </div>
+      <div class="recipe-col2">
+        <div id="recipe-box" class="recipe16" data-modal="modal-16">
+          <div id="japaneseSoup-text">
+            <h2><i>Japanese Ramen Soup</i></h2>
+          </div>
+          <div id="japanese-soup">
+            <img
+              src="https://cdn.media.amplience.net/i/japancentre/recipe-233-japanese-ramen-noodles/Japanese-ramen-noodles?$poi$&w=700&h=410&sm=c&fmt=auto"
+            />
+          </div>
+        </div>
+
+        <div id="modal-16" class="modal modal-recipe16">
+          <div class="modal-content modal-content-recipe16">
+            <span class="close-btn close-btn-recipe16">&times;</span>
+            <h2>Japanese Ramen Soup</h2>
+            <p class="calories16"></p>
+            <p class="cookTime16"></p>
+            <p class="cuisine16"></p>
+            <p class="ingredients16"></p>
+            <p class="instructions16"></p>
+            <p class="prepTime16"></p>
+            <p class="serving16"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe17" data-modal="modal-17">
+          <div id="chickpea-text">
+            <h2><i>Moroccan Chickpea Tagine</i></h2>
+          </div>
+          <div id="chickpea">
+            <img
+              src="https://ca-times.brightspotcdn.com/dims4/default/0736dfe/2147483647/strip/true/crop/2700x1688+0+772/resize/1200x750!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd7%2F4e%2Fe06e77d74a3dacd80fca0e66f32c%2Fthe-bean-book-moroccan-chickpea-tagine.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-17" class="modal modal-recipe17">
+          <div class="modal-content modal-content-recipe17">
+            <span class="close-btn close-btn-recipe17">&times;</span>
+            <h2>Moroccan Chickpea Tagine</h2>
+            <p class="calories17"></p>
+            <p class="cookTime17"></p>
+            <p class="cuisine17"></p>
+            <p class="ingredients17"></p>
+            <p class="instructions17"></p>
+            <p class="prepTime17"></p>
+            <p class="serving17"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe18" data-modal="modal-18">
+          <div id="koreanBibimbap-text">
+            <h2><i>Korean Bibimbap</i></h2>
+          </div>
+          <div id="korean-bibimbap">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Dolsot-bibimbap.jpg/1200px-Dolsot-bibimbap.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-18" class="modal modal-recipe18">
+          <div class="modal-content modal-content-recipe18">
+            <span class="close-btn close-btn-recipe18">&times;</span>
+            <h2>Korean Bibimbap</h2>
+            <p class="calories18"></p>
+            <p class="cookTime18"></p>
+            <p class="cuisine18"></p>
+            <p class="ingredients18"></p>
+            <p class="instructions18"></p>
+            <p class="prepTime18"></p>
+            <p class="serving18"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe19" data-modal="modal-19">
+          <div id="moussaka-text">
+            <h2><i>Greek Moussaka</i></h2>
+          </div>
+          <div id="moussaka">
+            <img
+              src="https://www.mygreekdish.com/wp-content/uploads/2013/05/Moussaka-recipe-Traditional-Greek-Moussaka-with-Eggplants.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-19" class="modal modal-recipe19">
+          <div class="modal-content modal-content-recipe19">
+            <span class="close-btn close-btn-recipe19">&times;</span>
+            <h2>Greek Moussaka</h2>
+            <p class="calories19"></p>
+            <p class="cookTime19"></p>
+            <p class="cuisine19"></p>
+            <p class="ingredients19"></p>
+            <p class="instructions19"></p>
+            <p class="prepTime19"></p>
+            <p class="serving19"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe20" data-modal="modal-20">
+          <div id="butterChicken-text">
+            <h2><i>Butter Chicken (Murgh Makhani)</i></h2>
+          </div>
+          <div id="butter-chicken">
+            <img
+              src="https://middlebury.coop/wp-content/uploads/2022/09/Butter-Chicken.-SS.-Low-Res.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-20" class="modal modal-recipe20">
+          <div class="modal-content modal-content-recipe20">
+            <span class="close-btn close-btn-recipe20">&times;</span>
+            <h2>Butter Chicken (Murgh Makhani)</h2>
+            <p class="calories20"></p>
+            <p class="cookTime20"></p>
+            <p class="cuisine20"></p>
+            <p class="ingredients20"></p>
+            <p class="instructions20"></p>
+            <p class="prepTime20"></p>
+            <p class="serving20"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe21" data-modal="modal-21">
+          <div id="greenCurry-text">
+            <h2><i>Thai Green Curry</i></h2>
+          </div>
+          <div id="green-curry">
+            <img
+              src="https://www.eatingthaifood.com/wp-content/uploads/2017/02/authentic-thai-green-curry-recipe.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-21" class="modal modal-recipe21">
+          <div class="modal-content modal-content-recipe21">
+            <span class="close-btn close-btn-recipe21">&times;</span>
+            <h2>Thai Green Curry</h2>
+            <p class="calories21"></p>
+            <p class="cookTime21"></p>
+            <p class="cuisine21"></p>
+            <p class="ingredients21"></p>
+            <p class="instructions21"></p>
+            <p class="prepTime21"></p>
+            <p class="serving21"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe22" data-modal="modal-22">
+          <div id="mangoLassi-text">
+            <h2><i>Mango Lassi</i></h2>
+          </div>
+          <div id="mango-lassi">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq8oixX9OCTl_i3RErqjhNeJwCzL1P6O1WDg&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-22" class="modal modal-recipe22">
+          <div class="modal-content modal-content-recipe22">
+            <span class="close-btn close-btn-recipe22">&times;</span>
+            <h2>Mango Lassi</h2>
+            <p class="calories22"></p>
+            <p class="cookTime22"></p>
+            <p class="cuisine22"></p>
+            <p class="ingredients22"></p>
+            <p class="instructions22"></p>
+            <p class="prepTime22"></p>
+            <p class="serving22"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe23" data-modal="modal-23">
+          <div id="tiramisu-text">
+            <h2><i>Italian Tiramisu</i></h2>
+          </div>
+          <div id="tiramisu">
+            <img
+              src="https://staticcookist.akamaized.net/wp-content/uploads/sites/22/2024/09/THUMB-VIDEO-2_rev1-56.jpeg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-23" class="modal modal-recipe23">
+          <div class="modal-content modal-content-recipe23">
+            <span class="close-btn close-btn-recipe23">&times;</span>
+            <h2>Italian Tiramisu</h2>
+            <p class="calories23"></p>
+            <p class="cookTime23"></p>
+            <p class="cuisine23"></p>
+            <p class="ingredients23"></p>
+            <p class="instructions23"></p>
+            <p class="prepTime23"></p>
+            <p class="serving23"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe24" data-modal="modal-24">
+          <div id="turkishKebabs-text">
+            <h2><i>Turkish Kebabs</i></h2>
+          </div>
+          <div id="turkish-kebabs">
+            <img
+              src="https://cookingorgeous.com/wp-content/uploads/2021/04/shish-tawook-turkish-chicken-kebab-22.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-24" class="modal modal-recipe24">
+          <div class="modal-content modal-content-recipe24">
+            <span class="close-btn close-btn-recipe24">&times;</span>
+            <h2>Turkish Kebabs</h2>
+            <p class="calories24"></p>
+            <p class="cookTime24"></p>
+            <p class="cuisine24"></p>
+            <p class="ingredients24"></p>
+            <p class="instructions24"></p>
+            <p class="prepTime24"></p>
+            <p class="serving24"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe25" data-modal="modal-25">
+          <div id="smoothie-text">
+            <h2><i>Blueberry Banana Smoothie</i></h2>
+          </div>
+          <div id="smoothie">
+            <img
+              src="https://www.homemadefoodjunkie.com/wp-content/uploads/2022/01/blueberry-smoothie-480x270.jpg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-25" class="modal modal-recipe25">
+          <div class="modal-content modal-content-recipe25">
+            <span class="close-btn close-btn-recipe25">&times;</span>
+            <h2>Blueberry Banana Smoothie</h2>
+            <p class="calories25"></p>
+            <p class="cookTime25"></p>
+            <p class="cuisine25"></p>
+            <p class="ingredients25"></p>
+            <p class="instructions25"></p>
+            <p class="prepTime25"></p>
+            <p class="serving25"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe26" data-modal="modal-26">
+          <div id="sweetCorn-text">
+            <h2><i>Mexican Street Corn (Elote)</i></h2>
+          </div>
+          <div id="sweet-corn">
+            <img
+              src="https://hips.hearstapps.com/hmg-prod/images/elote-index-6464fa89bd2fe.jpg?crop=0.8891650270960616xw:1xh;center,top&resize=1200:*"
+            />
+          </div>
+        </div>
+
+        <div id="modal-26" class="modal modal-recipe26">
+          <div class="modal-content modal-content-recipe26">
+            <span class="close-btn close-btn-recipe26">&times;</span>
+            <h2>Mexican Street Corn (Elote)</h2>
+            <p class="calories26"></p>
+            <p class="cookTime26"></p>
+            <p class="cuisine26"></p>
+            <p class="ingredients26"></p>
+            <p class="instructions26"></p>
+            <p class="prepTime26"></p>
+            <p class="serving26"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe27" data-modal="modal-27">
+          <div id="borscht-text">
+            <h2><i>Russian Borscht</i></h2>
+          </div>
+          <div id="borscht">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_TlHp7Ag-6FTXI5nKY7MIw-omjOiSBMXwtQ&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-27" class="modal modal-recipe27">
+          <div class="modal-content modal-content-recipe27">
+            <span class="close-btn close-btn-recipe27">&times;</span>
+            <h2>Russian Borscht</h2>
+            <p class="calories27"></p>
+            <p class="cookTime27"></p>
+            <p class="cuisine27"></p>
+            <p class="ingredients27"></p>
+            <p class="instructions27"></p>
+            <p class="prepTime27"></p>
+            <p class="serving27"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe28" data-modal="modal-28">
+          <div id="masalaDosa-text">
+            <h2><i>South Indian Masala Dosa</i></h2>
+          </div>
+          <div id="masala-dosa">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSSe5VHZHhDB6_qQ0GpHFQk52BvSW-K1Ns5Q&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-28" class="modal modal-recipe28">
+          <div class="modal-content modal-content-recipe28">
+            <span class="close-btn close-btn-recipe28">&times;</span>
+            <h2>South Indian Masala Dosa</h2>
+            <p class="calories28"></p>
+            <p class="cookTime28"></p>
+            <p class="cuisine28"></p>
+            <p class="ingredients28"></p>
+            <p class="instructions28"></p>
+            <p class="prepTime28"></p>
+            <p class="serving28"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe29" data-modal="modal-29">
+          <div id="falafelWrap-text">
+            <h2><i>Lebanese Falafel Wrap</i></h2>
+          </div>
+          <div id="falafel-wrap">
+            <img
+              src="https://i.cdn.newsbytesapp.com/images/l52420240917154348.jpeg"
+            />
+          </div>
+        </div>
+
+        <div id="modal-29" class="modal modal-recipe29">
+          <div class="modal-content modal-content-recipe29">
+            <span class="close-btn close-btn-recipe29">&times;</span>
+            <h2>Lebanese Falafel Wrap</h2>
+            <p class="calories29"></p>
+            <p class="cookTime29"></p>
+            <p class="cuisine29"></p>
+            <p class="ingredients29"></p>
+            <p class="instructions29"></p>
+            <p class="prepTime29"></p>
+            <p class="serving29"></p>
+          </div>
+        </div>
+        <div id="recipe-box" class="recipe30" data-modal="modal-30">
+          <div id="caipirinha-text">
+            <h2><i>Brazilian Caipirinha</i></h2>
+          </div>
+          <div id="caipirinha">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROD1ADrtB2ubSxQrYXCulftE6AhgnYg_SyzQ&s"
+            />
+          </div>
+        </div>
+
+        <div id="modal-30" class="modal modal-recipe30">
+          <div class="modal-content modal-content-recipe30">
+            <span class="close-btn close-btn-recipe30">&times;</span>
+            <h2>Brazilian Caipirinha</h2>
+            <p class="calories30"></p>
+            <p class="cookTime30"></p>
+            <p class="cuisine30"></p>
+            <p class="ingredients30"></p>
+            <p class="instructions30"></p>
+            <p class="prepTime30"></p>
+            <p class="serving30"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
